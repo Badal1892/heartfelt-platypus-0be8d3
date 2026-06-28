@@ -1,0 +1,57 @@
+body{
+    background-color: orange;
+}
+
+.head{
+    color: darkblue;
+}
+
+#bglime{
+    background-color: lime;
+}
+
+#bglime span{
+    color: red;
+}
+p{
+    color: white;
+}
+
+#para{
+    color: green;
+}
+
+p span{
+    color: black;
+    font-size: 30px;
+}
+
+ul > li:first-child > a{
+    color: blue;
+    text-decoration: underline;
+}
+
+ul > li:last-child > a{
+    color: red;
+    text-decoration: underline;
+}
+
+ol > li{
+    color: black;
+}
+
+ol > li:nth-child(2){
+    color: blue;
+}
+
+ol > li:nth-child(3){
+    color: red;
+}
+
+ol > li:nth-child(4){
+    color: green;
+}
+
+ol > li:nth-child(5){
+    color: orange;
+}
